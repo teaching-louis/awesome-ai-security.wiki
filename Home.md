@@ -1,5 +1,5 @@
 # Awesome AI Security [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-Curation of awesome AI resources
+Curation of awesome AI resources. Head over to the [wiki tab](https://github.com/teaching-louis/awesome-ai-security/wiki/Home) for a table of contents
 
 If you want to contribute, create a PR or contact me [LinkedIn](https://linkedin.com/in/louiscremen)
 
